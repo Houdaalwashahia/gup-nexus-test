@@ -128,7 +128,7 @@ dialog:not([open]){display:none!important}
 .min-card:not(.open) .meet-meta{display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
 .min-body{display:grid;gap:10px}.min-body[hidden]{display:none}
 </style>
-<style>#minDlg .min-sec>span:first-child,#minDlg h3.min-sec{font-size:1.02rem;font-weight:700;color:var(--text,#161C2B)}#minDlg .min-sec{margin-top:6px}.min-sub{margin:10px 0 4px;font-size:.92rem}.min-meta2{margin:0 0 8px;color:var(--muted,#5A6479);font-size:.86rem}</style><style>.min-card .min-text,.min-card .min-text *{font-weight:500;color:var(--text,#161C2B)}.min-card .min-text{font-size:1rem;line-height:1.85}.min-card h4.min-sub{font-weight:700;color:var(--text,#161C2B)}</style><style>#mrDlg .mr-fmt-row{display:flex;gap:18px;flex-wrap:wrap;margin-top:4px}</style><style id="gupStage1">
+<style>#minDlg .min-sec>span:first-child,#minDlg h3.min-sec{font-size:1.02rem;font-weight:700;color:var(--text,#161C2B)}#minDlg .min-sec{margin-top:6px}.min-sub{margin:10px 0 4px;font-size:.92rem}.min-meta2{margin:0 0 8px;color:var(--muted,#5A6479);font-size:.86rem}</style><style>.min-card .min-text,.min-card .min-text *{font-weight:500;color:var(--text,#161C2B)}.min-card .min-text{font-size:1rem;line-height:1.85}.min-card h4.min-sub{font-weight:700;color:var(--text,#161C2B)}</style><style>#mrDlg .mr-fmt-row{display:flex;gap:18px;flex-wrap:wrap;margin-top:4px}</style><style id="gupRedesign">
 /* ===== GUP unified look (stage 1, test copy) ===== */
 :root{--u-blue:#2F57CD;--u-blue-d:#1E40A8;--u-blue-s:#E8EDFB;--u-ink:#161A24;--u-muted:#5A6479;--u-line:#D5DCE6;--u-bg:#F4F5F8;--u-ok:#15803D;--u-ok-s:#DCFCE7;--u-warn:#B45309;--u-warn-s:#FEF3C7;--u-bad:#B42318;--u-bad-s:#FEE4E2;--u-r:8px;--u-rc:12px;--fs-xs:12px!important;--fs-s:12px!important}
 html body .btn{border-radius:var(--u-r)!important;font-weight:600!important;box-shadow:none!important;text-transform:none!important}
@@ -211,6 +211,127 @@ body.u-mtg-on{overflow:hidden}
 .u-empty{color:var(--u-muted);font-size:14px;padding:18px;text-align:center}
 .u-empty b{display:block;color:var(--u-ink);margin-bottom:4px}
 .u-back{background:none;border:0;color:var(--u-blue);font:inherit;font-weight:600;font-size:13px;cursor:pointer;padding:0;margin-bottom:8px}
+
+
+/* ===== GUP stage 2 (test copy) ===== */
+:root{--u-fg:var(--fg,#161A24);--u-sf:var(--surface,#fff);--u-sf2:var(--surface-2,#EEF1F6);--u-ln:var(--line,#D5DCE6);--u-mu:var(--muted,#5A6479)}
+.u-ic{width:18px;height:18px;flex:none}
+.u-home *,.u-side .u-nav *,.u-ngrp *{box-sizing:border-box}
+/* ---------- sidebar ---------- */
+.u-side .sg[data-sg="home"],.u-side .ap-side,.u-side .side-user,.u-side .dcount,.u-side .nv-s{display:none!important}
+.u-side .sg,.u-side .sg-h{border:0!important;background:none!important;box-shadow:none!important}
+.u-side .u-nav{display:flex;flex-direction:column;gap:2px;padding:4px 8px}
+.u-side .u-nav .nav-item,.u-side .sg-adm .nav-item{display:flex!important;align-items:center;gap:10px;min-height:38px;padding:6px 10px!important;border-radius:8px!important;font-size:14px!important;font-weight:500!important;color:var(--u-fg)!important;background:none;border:0;text-align:start;position:relative;width:100%}
+.u-side .u-nav .nav-item>svg:not(.u-ic),.u-side .u-nav .nav-item>i.ds-ni,.u-side .sg-mebtn>.av,.u-side .sg-help>svg:not(.u-ic),.u-side .sg-help>i{display:none!important}
+.u-side .u-nav .nav-item .u-nav-ic{color:var(--u-mu)}
+.u-side .u-nav .nav-item:hover{background:var(--u-sf2)!important}
+.u-side .u-nav .nav-item[aria-current="page"],.u-side .u-nav .nav-item.active,.u-side .u-nav .nav-item[aria-current="true"]{background:var(--u-blue-s)!important;color:var(--u-blue-d)!important;font-weight:700!important}
+.u-side .u-nav .nav-item[aria-current="page"] .u-nav-ic,.u-side .u-nav .nav-item.active .u-nav-ic{color:var(--u-blue)}
+.u-side .u-nav .nav-item[aria-current="page"]::before,.u-side .u-nav .nav-item.active::before{content:"";position:absolute;inset-inline-start:-8px;top:8px;bottom:8px;width:3px;border-radius:3px;background:var(--u-blue)}
+.u-side .u-nav .nav-item:focus-visible,.u-gh:focus-visible{outline:2px solid var(--u-blue);outline-offset:1px}
+.u-side .ddot{width:10px!important;height:10px!important;border-radius:3px!important;margin-inline:4px;flex:none}
+.u-ngrp{margin:10px 0 0;padding-top:8px;border-top:1px solid var(--u-ln)}
+.u-gh{display:flex;align-items:center;gap:6px;width:calc(100% - 16px);margin:0 8px 2px;padding:6px 10px;background:none;border:0;border-radius:8px;font:inherit;font-size:12px;font-weight:700;color:var(--u-mu);cursor:pointer;text-align:start}
+.u-gh:hover{color:var(--u-fg)}
+.u-gh .u-chev{width:14px;height:14px;transition:transform .15s}
+.u-gh[aria-expanded="false"] .u-chev{transform:rotate(90deg)}
+html[dir="ltr"] .u-gh[aria-expanded="false"] .u-chev{transform:rotate(-90deg)}
+.u-side .sg-adm{margin-top:10px;padding-top:8px;border-top:1px solid var(--u-ln)}
+/* ---------- top bar search ---------- */
+#qsBtn.u-qs{display:inline-flex!important;align-items:center;gap:8px;order:-1;width:auto!important;min-width:min(380px,34vw);height:38px;padding:0 12px!important;border:1px solid var(--u-ln)!important;border-radius:8px!important;background:var(--u-sf2)!important;color:var(--u-mu)!important;font:inherit;font-size:13px;font-weight:500!important;cursor:text;justify-content:flex-start}
+#qsBtn.u-qs:hover{border-color:#9AA6BC!important}
+#qsBtn.u-qs .u-qs-t{flex:1;text-align:start;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#qsBtn.u-qs kbd,.u-keys kbd{font:600 12px/1 Inter,system-ui,sans-serif;padding:4px 6px;border:1px solid var(--u-ln);border-bottom-width:2px;border-radius:5px;background:var(--u-sf);color:var(--u-mu)}
+@media (max-width:760px){#qsBtn.u-qs{min-width:0;width:38px!important;padding:0!important;justify-content:center}#qsBtn.u-qs .u-qs-t,#qsBtn.u-qs kbd{display:none}}
+/* ---------- home ---------- */
+#homeWrap.u-home{max-width:1160px;display:flex;flex-direction:column;gap:18px}
+.u-home .ap-ban{display:none!important}
+.u-hd{padding:6px 2px 2px}
+.u-hd-d{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--u-mu);font-weight:500}
+.u-hd-d .u-hj{padding-inline-start:14px;border-inline-start:1px solid var(--u-ln)}
+.u-hd h1{margin:6px 0 4px;font-size:30px;line-height:1.25;font-weight:800;letter-spacing:0;color:var(--u-fg)}
+.u-hd-s{margin:0;font-size:16px;color:var(--u-mu)}
+.u-an{display:flex;align-items:center;gap:12px;padding:10px 12px 10px 14px;background:var(--u-sf);border:1px solid var(--u-ln);border-inline-start:4px solid var(--u-blue);border-radius:10px}
+.u-an .u-ic{color:var(--u-blue)}
+.u-an p{margin:0;flex:1;min-width:0;font-size:14px;color:var(--u-fg);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.u-an-n{font-size:12px;font-weight:700;color:var(--u-mu)}
+.u-g2{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:18px;align-items:start}
+.u-live{display:flex;flex-direction:column;gap:18px}
+.u-live .hm-card{margin:0!important}
+@media (max-width:900px){.u-g2{grid-template-columns:1fr}}
+.u-sec{background:var(--u-sf);border:1px solid var(--u-ln);border-radius:12px;padding:16px}
+.u-sec-plain{background:none;border:0;padding:0}
+.u-sh{display:flex;align-items:center;gap:10px;margin:0 0 10px}
+.u-sh h2{margin:0;font-size:16px;font-weight:700;color:var(--u-fg)}
+.u-list{list-style:none;margin:0;padding:0}
+.u-list li+li{border-top:1px solid var(--u-ln)}
+.u-row{display:flex;align-items:center;gap:12px;width:100%;min-height:46px;padding:8px 6px;background:none;border:0;border-radius:8px;font:inherit;color:var(--u-fg);text-align:start;cursor:pointer}
+.u-row:hover{background:var(--u-sf2)}
+.u-row:focus-visible,.u-tm:focus-visible{outline:2px solid var(--u-blue);outline-offset:1px}
+.u-row-t{flex:1;min-width:0;font-size:14px;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.u-row-t small{display:block;font-weight:400;font-size:12px;color:var(--u-mu)}
+.u-row-m{display:flex;align-items:center;gap:8px;flex:none;font-size:12px;color:var(--u-mu)}
+.u-due{font-size:12px;font-weight:600;color:var(--u-mu);min-width:64px;text-align:end}
+.u-due.late{color:var(--u-bad)}.u-due.today{color:var(--u-warn)}
+.u-mt-d{display:flex;flex-direction:column;min-width:96px;flex:none}
+.u-mt-d b{font-size:13px;color:var(--u-fg)}.u-mt-d small{font-size:12px;color:var(--u-mu);text-align:start}
+.u-more{margin:8px 6px 0;font-size:12px;color:var(--u-mu)}
+.u-qa{display:flex;align-items:center;gap:8px;margin:0 0 6px;padding:0 10px;border:1px dashed #AEB8CA;border-radius:8px;background:var(--u-sf2)}
+.u-qa .u-ic{color:var(--u-mu)}
+.u-qa .input{flex:1;border:0!important;background:none!important;box-shadow:none!important;height:40px;font-size:14px;padding:0!important;color:var(--u-fg)}
+.u-qa:focus-within{border-style:solid;border-color:var(--u-blue)}
+.u-qa .input:focus{outline:none}
+.u-zero{display:flex;flex-direction:column;gap:4px;padding:18px 6px;font-size:13px;color:var(--u-mu)}
+.u-zero b{font-size:14px;color:var(--u-fg)}
+.u-tms{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media (max-width:900px){.u-tms{grid-template-columns:1fr}}
+.u-tm{display:flex;flex-direction:column;gap:10px;width:100%;height:100%;padding:16px 16px 14px;background:var(--u-sf);border:1px solid var(--u-ln);border-inline-start:5px solid var(--tc);border-radius:12px;font:inherit;color:var(--u-fg);text-align:start;cursor:pointer}
+.u-tm:hover{border-color:#9AA6BC;border-inline-start-color:var(--tc)}
+.u-tm-h b{display:block;font-size:15px}.u-tm-h small{font-size:12px;color:var(--u-mu)}
+.u-tm-p{display:flex;align-items:baseline;gap:8px}
+.u-tm-p b{font-size:34px;line-height:1;font-weight:800;color:var(--tc)}
+.u-tm-p small{font-size:12px;color:var(--u-mu)}
+.u-tm .u-bar{display:block;height:6px;border-radius:6px;background:var(--u-sf2);overflow:hidden}
+.u-tm .u-bar i{display:block;height:100%;background:var(--tc);border-radius:6px}
+.u-tm-k{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--u-mu)}
+.u-tm-k b{color:var(--u-fg)}.u-tm-k .bad,.u-tm-k .bad b{color:var(--u-bad)}
+.u-st{font-size:12px;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.u-st.ok{color:var(--u-ok)}.u-st.warn{color:var(--u-warn)}.u-st.bad{color:var(--u-bad)}.u-st.none{color:var(--u-mu)}
+/* the scrolling announcement ticker is replaced by the one line on the home page */
+#annBar{display:none!important}
+/* page headers: plain titles instead of tall coloured banners */
+html body .view-head.hero{background:none!important;color:var(--u-fg)!important;padding:4px 2px 0!important;min-height:0!important;border:0!important;box-shadow:none!important}
+html body .view-head.hero::before,html body .view-head.hero::after{display:none!important}
+html body .view-head.hero h1{color:var(--u-fg)!important;font-size:26px!important;font-weight:800!important}
+html body .view-head.hero .meta-line{color:var(--u-mu)!important}
+/* calendar tabs read as tabs */
+.mt-sw{margin:4px 0 14px!important}
+/* shortcuts dialog */
+#uKeys{width:min(440px,calc(100vw - 24px))}
+.u-keys{width:100%;border-collapse:collapse;font-size:14px}
+.u-keys td{padding:9px 4px;border-bottom:1px solid var(--u-ln)}
+.u-keys td:last-child{text-align:end;white-space:nowrap}
+@media (prefers-reduced-motion:reduce){.u-gh .u-chev{transition:none}}
+
+/* team board: one team switcher (the sidebar), calm header with the same numbers as the home card */
+.u-dept #teamSeg{display:none!important}
+html body .dept-banner{background:var(--u-sf)!important;color:var(--u-fg)!important;border:1px solid var(--u-ln)!important;border-inline-start:5px solid var(--tc)!important;border-radius:12px!important;box-shadow:none!important;padding:16px 18px!important;min-height:0!important}
+html body .dept-banner .wm,html body .dept-banner .govmark,html body .dept-banner::before,html body .dept-banner::after{display:none!important}
+html body .dept-banner h1{color:var(--u-fg)!important;font-size:24px!important;font-weight:800!important;margin:0 0 4px!important}
+html body .dept-banner .meta-line,html body .dept-banner .meta-line span{color:var(--u-mu)!important}
+html body .dept-banner .meta-line .late-txt{color:var(--u-bad)!important}
+html body .dept-banner .role-chip{background:var(--u-sf2)!important;color:var(--u-fg)!important;border:0!important}
+/* one door per action */
+#meetView [data-mm-book],#filesView [data-act="upload"],#mwView .btn[data-mysp="mine"],#mwView [data-hm-mine],#mwView .tl-b[data-mysp="settings"]{display:none!important}
+.u-qa .input::placeholder{color:#5A6479;opacity:1}
+/* dark theme: follow the app's own colours */
+html[data-theme="dark"]{--u-blue-s:#1F2A4A;--u-blue-d:#AFC3FF;--u-ink:var(--fg,#e5e9f2);--u-muted:var(--muted,#98A1B5);--u-line:var(--line,#2a3247)}
+html[data-theme="dark"] body .btn:not(.primary):not(.danger):not(.ghost):not(.icon):not(.ok):not([aria-pressed="true"]){background:var(--surface,#161A24)!important;color:var(--fg,#e5e9f2)!important;border-color:var(--line,#2a3247)!important}
+html[data-theme="dark"] .u-mm{background:var(--surface,#161A24);border-color:var(--line,#2a3247)}
+html[data-theme="dark"] .u-mm button,html[data-theme="dark"] .u-mm .u-mh b{color:var(--fg,#e5e9f2)}
+html[data-theme="dark"] .u-qa,html[data-theme="dark"] #qsBtn.u-qs{border-color:var(--line,#2a3247)!important}
+html[data-theme="dark"] .u-qa .input::placeholder{color:#98A1B5}
+html[data-theme="dark"] .u-tm-p b{filter:brightness(1.45)}
 
 </style>
 </head><body>
@@ -9951,7 +10072,7 @@ async function saveSeries(data,scope){const clashes=[],today=todayStr(),em=editi
 $("#mRecBtn").addEventListener("click",openRec);
 document.addEventListener("click",e=>{if(e.target.closest)kpiClick(e)});
 $("#tCmtIn").addEventListener("keydown",e=>{if(e.key==="Enter"&&!e.shiftKey&&!e.isComposing&&$("#mentionList").hidden){e.preventDefault();$("#tCmtSend").click()}});
-/* ===== stage 1 patch ===== */
+/* ===== redesign patch (test copy) ===== */
 /* ===== GUP stage 1 (test copy): photo menu, team cards, meeting mode, tidy headings ===== */
 (function(){"use strict";
 const L=(ar,en)=>S.lang==="en"?en:ar;
@@ -10073,8 +10194,121 @@ let tq=0;const mo=new MutationObserver(()=>{if(tq)return;tq=requestAnimationFram
 mo.observe(document.body,{childList:true,subtree:true});try{tidy()}catch(e){}
 /* priority dot on the home mini board: add the word for screen readers and a tooltip */
 new MutationObserver(()=>{document.querySelectorAll(".hm-pd:not([data-u])").forEach(d=>{d.dataset.u="1";const p=(d.className.match(/p-(\w+)/)||[])[1]||"medium";d.removeAttribute("aria-hidden");d.setAttribute("role","img");d.setAttribute("aria-label",t("priority")+": "+t("pr_"+p));d.title=t("pr_"+p)})}).observe(document.body,{childList:true,subtree:true});
-})();
 
+
+/* ===== GUP stage 2 (test copy): calm home, one door per page, short grouped sidebar, search in the top bar, keyboard shortcuts ===== */
+const IC={
+  home:'<path d="M4 11 12 4l8 7"/><path d="M6 10v10h12V10"/>',
+  me:'<circle cx="12" cy="8" r="3.5"/><path d="M5 20c1.2-3.5 4-5 7-5s5.8 1.5 7 5"/>',
+  msg:'<path d="M4 5h16v11H9l-5 4z"/>',
+  cal:'<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/>',
+  lib:'<path d="M4 6a2 2 0 0 1 2-2h4l2 2h6a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/>',
+  ent:'<path d="M4 20V8l8-4 8 4v12"/><path d="M9 20v-6h6v6M8 10h.01M16 10h.01"/>',
+  shared:'<circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="7" r="2.5"/><circle cx="12" cy="17" r="2.5"/><path d="M8.5 9 11 15M15.5 9 13 15"/>',
+  mtg:'<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M12 16v4M8 20h8M8 12V9M12 12V7M16 12v-2"/>',
+  help:'<circle cx="12" cy="12" r="8.5"/><path d="M9.6 9.5a2.5 2.5 0 1 1 3.4 2.3c-.6.3-1 .8-1 1.5V14M12 17.2h.01"/>',
+  chev:'<path d="m6 9 6 6 6-6"/>',search:'<circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/>',plus:'<path d="M12 5v14M5 12h14"/>',
+  ann:'<path d="M4 10v4h3l6 4V6L7 10z"/><path d="M17 9a4 4 0 0 1 0 6"/>'};
+const ico=(k,c)=>`<svg class="u-ic ${c||""}" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${IC[k]}</svg>`;
+
+/* ---------- sidebar: one list, one door per page ---------- */
+function buildNav(){const sb=$("#sidebar");if(!sb||sb.dataset.u2)return;const g=s=>sb.querySelector(s);const top=g(".sg-topnav");if(!top)return;sb.dataset.u2="1";
+  const it={home:g('.nav-item[data-view="home"]'),me:g("#navMe"),msg:g("#navMs"),cal:g(".nv-cal"),lib:g('.nav-item[data-view="files"]'),ent:g('.nav-item[data-view="entities"]'),shared:g('.nav-item[data-view="shared"]'),mtg:g(".u-mtg-nav")};
+  for(const k in it){const n=it[k];if(!n)continue;n.classList.add("u-ni-"+k);n.insertAdjacentHTML("afterbegin",ico(k,"u-nav-ic"))}
+  top.classList.add("u-nav");["home","me","msg","cal","lib","ent"].forEach(k=>it[k]&&top.appendChild(it[k]));
+  const grp=document.createElement("section");grp.className="u-ngrp";let shut=false;try{shut=localStorage.getItem("u2DeptShut")==="1"}catch(e){}
+  grp.innerHTML=`<button type="button" class="u-gh" aria-expanded="${!shut}" aria-controls="uDeptNav">${ico("chev","u-chev")}<span id="uDeptL">${esc(t("navDepts"))}</span></button><nav class="side-nav u-nav" id="uDeptNav" aria-labelledby="uDeptL"${shut?" hidden":""}></nav>`;
+  const dn=grp.querySelector("nav");[...sb.querySelectorAll('.dept-item[data-dept]')].forEach(n=>dn.appendChild(n));it.shared&&dn.appendChild(it.shared);it.mtg&&dn.appendChild(it.mtg);
+  top.after(grp);
+  grp.querySelector(".u-gh").addEventListener("click",e=>{const b=e.currentTarget,o=b.getAttribute("aria-expanded")==="true";b.setAttribute("aria-expanded",String(!o));dn.hidden=o;try{localStorage.setItem("u2DeptShut",o?"1":"0")}catch(x){}});
+  const hp=g(".sg-help");if(hp){hp.insertAdjacentHTML("afterbegin",ico("help","u-nav-ic"));hp.classList.add("u-ni-help")}
+  sb.classList.add("u-side")}
+
+/* ---------- top bar: a real search field instead of a magnifier icon ---------- */
+function buildSearch(){const b=$("#qsBtn");if(!b||b.dataset.u2)return;b.dataset.u2="1";b.classList.add("u-qs");const mac=/Mac|iPhone|iPad/.test(navigator.platform||"");
+  b.innerHTML=`${ico("search")}<span class="u-qs-t">${esc(L("ابحث عن مهمة أو اجتماع أو شخص أو ملف","Search tasks, meetings, people, files"))}</span><kbd class="num" dir="ltr">${mac?"⌘":"Ctrl"} K</kbd>`;
+  b.setAttribute("aria-label",L("بحث","Search")+" ("+(mac?"⌘":"Ctrl")+" K)");b.removeAttribute("title")}
+function relabel2(){const b=$("#qsBtn .u-qs-t");if(b)b.textContent=L("ابحث عن مهمة أو اجتماع أو شخص أو ملف","Search tasks, meetings, people, files");const d=$("#uDeptL");if(d)d.textContent=t("navDepts")}
+
+/* ---------- photo menu: keep only what has no other door ---------- */
+mItems=function(){const vis=id=>{const el=document.getElementById(id);return el&&!el.hidden};
+  const it=[["set","ri-settings-3-line",L("ملفي والإعدادات","Profile and settings")],["-"],["lang","ri-translate-2",S.lang==="en"?"العربية":"English"]];
+  if(vis("themeBtn"))it.push(["theme","ri-moon-line",L("الوضع الداكن / الفاتح","Dark / light")]);
+  it.push(["keys","ri-keyboard-line",L("اختصارات لوحة المفاتيح","Keyboard shortcuts")],["tour","ri-compass-3-line",t("tourBtn")]);if(vis("installBtn"))it.push(["inst","ri-download-2-line",t("apSideT")]);
+  it.push(["-"],["out","ri-logout-box-r-line",t("signOut")]);return it};
+mm.addEventListener("click",e=>{const b=e.target.closest('[data-u-mm="keys"]');if(b)setTimeout(openKeys,60)});
+
+/* ---------- home: one calm page, nothing twice ---------- */
+const hmT=(n,one,two,many)=>n===1?one:n===2?two:many.replace("{n}",n);
+function dayWord(d){const T=todayStr();if(d===T)return L("اليوم","Today");if(d===dPlus(1))return L("غداً","Tomorrow");try{return new Date(d+"T12:00:00").toLocaleDateString(S.lang==="en"?"en-GB":"ar-OM-u-nu-latn",{weekday:"long",day:"numeric",month:"long"})}catch(e){return fmtDate(d)}}
+function hijri(){try{return new Date().toLocaleDateString("ar-SA-u-ca-islamic-umalqura-nu-latn",{day:"numeric",month:"long",year:"numeric"})}catch(e){return""}}
+function leadName(tm){try{const ro=roster(),p=DIR.find(q=>{const r=ro[(q.email||"").toLowerCase()]||{};return r.lead&&r.team===tm});return p?(p.name||""):""}catch(e){return""}}
+function t12(v){try{return hm12(v)}catch(e){return v||""}}
+function roomName(id){const r=(S.rooms||[]).find(z=>z.id===id);return r?r.name:""}
+function homeHTML(old){const T=todayStr(),me=S.me,first=((meP()||{}).name||"").split(" ")[0],hr=new Date().getHours();
+  const open=mineItems(me).filter(i=>!i.done).sort((a,b)=>(a.due||"9999").localeCompare(b.due||"9999")),late=open.filter(i=>i.due&&i.due<T).length,dueT=open.filter(i=>i.due===T).length;
+  const meets=liveMeets().filter(m=>m.date>=T).sort((a,b)=>(a.date+(a.time||"")).localeCompare(b.date+(b.time||""))),mToday=meets.filter(m=>m.date===T).length;
+  const en=S.lang==="en";
+  const parts=[mToday?(en?`${mToday} meeting${mToday>1?"s":""} today`:hmT(mToday,"اجتماع واحد اليوم","اجتماعين اليوم","{n} اجتماعات اليوم")):(en?"No meetings today":"ما فيه اجتماعات اليوم"),
+    open.length?(en?`${open.length} open task${open.length>1?"s":""}${late?`, ${late} late`:""}`:hmT(open.length,"مهمة وحدة مفتوحة","مهمتين مفتوحتين","{n} مهام مفتوحة")+(late?` ${late===open.length?(late===1?"وهي متأخرة":"كلها متأخرة"):`منها ${late} متأخرة`}`:"")):(en?"no open tasks":"ما فيه مهام مفتوحة")].filter(Boolean);
+  let dl="";try{dl=new Date().toLocaleDateString(en?"en-GB":"ar-OM-u-nu-latn",{weekday:"long",day:"numeric",month:"long"})}catch(e){}
+  const hj=en?"":hijri();
+  let h=`<header class="u-hd"><div class="u-hd-d"><span>${esc(dl)}</span>${hj?`<span class="u-hj">${esc(hj)}</span>`:""}</div><h1 id="uHi">${esc(hr<12?L("صباح الخير","Good morning"):L("مساء الخير","Good evening"))}${first?esc((en?", ":" يا ")+first):""}</h1><p class="u-hd-s">${esc(parts.join(en?", ":"، "))}.</p></header>`;
+  /* the one announcement line */
+  const an=(()=>{try{return annList()}catch(e){return[]}})(),a0=an[0];
+  h+=`<div class="u-an" role="region" aria-label="${esc(t("hmAnnH"))}">${ico("ann")}<p dir="auto">${a0?esc((a0.text||"").slice(0,180)):esc(L("ما فيه إعلانات جديدة","No new announcements"))}</p>${an.length>1?`<span class="u-an-n num">+${an.length-1}</span>`:""}<button type="button" class="btn sm" data-ann-list>${esc(L("الإعلانات","Announcements"))}</button></div>`;
+  /* my work + upcoming meetings */
+  const wr=S.canWrite&&!S.noDb;
+  const rows=open.slice(0,5).map(it=>{const cd=cdLabel(it.due);let st="";try{st=stLabel(it.st,it.team)}catch(e){}
+    const att=it.k==="t"?`data-hm-open="${esc(it.id)}"`:"data-hm-mine";
+    return`<li><button type="button" class="u-row" ${att}><span class="u-row-t" dir="auto">${esc(it.title||"")}</span><span class="u-row-m"><span class="u-chip ${it.st==="progress"||it.st==="review"?"blue":"none"}">${esc(st)}</span><span class="u-due ${cd.c}">${esc(cd.l)}</span></span></button></li>`}).join("");
+  const more=open.length>5?`<p class="u-more">${esc(en?`${open.length-5} more in My space`:`و${open.length-5} غيرها في «مساحتي»`)}</p>`:"";
+  const qa=wr?`<form class="u-qa" data-u-qa><label class="sr-only" for="uQa">${esc(L("مهمة جديدة","New task"))}</label>${ico("plus")}<input id="uQa" class="input" autocomplete="off" placeholder="${esc(L("مهمة جديدة: اكتب العنوان واضغط Enter","New task: type a title and press Enter"))}"></form>`:"";
+  const work=`<section class="u-sec" aria-labelledby="uMwH"><div class="u-sh"><h2 id="uMwH">${esc(L("مهامي","My tasks"))}</h2>${late?`<span class="u-chip bad">${esc(en?`${late} late`:`${late} متأخرة`)}</span>`:dueT?`<span class="u-chip warn">${esc(en?`${dueT} due today`:`${dueT} اليوم`)}</span>`:""}</div>${qa}${rows?`<ul class="u-list">${rows}</ul>${more}`:`<div class="u-zero"><b>${esc(L("ما عندك مهام مفتوحة","Nothing open for you"))}</b><span>${esc(wr?L("أي مهمة تنكتب فوق تنضاف لك مباشرة.","Type a title above to add one."):L("المهام اللي تنعطى لك بتطلع هني.","Tasks assigned to you will show here."))}</span></div>`}</section>`;
+  const mrows=meets.slice(0,3).map(m=>{const rn=roomName(m.roomId)||m.place||"";return`<li><button type="button" class="u-row u-mt" data-meet-open="${esc(m.id)}"><span class="u-mt-d"><b>${esc(dayWord(m.date))}</b><small class="num" dir="ltr">${esc(t12(m.time))}</small></span><span class="u-row-t" dir="auto">${esc(m.title||t("tabMeet"))}${rn?`<small dir="auto">${esc(rn)}</small>`:""}</span></button></li>`}).join("");
+  const mt=`<section class="u-sec" aria-labelledby="uMtH"><div class="u-sh"><h2 id="uMtH">${esc(L("الاجتماعات القادمة","Upcoming meetings"))}</h2></div>${mrows?`<ul class="u-list">${mrows}</ul>`:`<div class="u-zero"><b>${esc(L("ما فيه اجتماعات قادمة","No upcoming meetings"))}</b><span>${esc(L("الحجز والاجتماعات كلها في «التقويم».","Booking and meetings live in Calendar."))}</span></div>`}</section>`;
+  h+=`<div class="u-g2">${work}${mt}</div>`;
+  /* teams */
+  if(S.kpis&&S.kpis.length){const cards=TEAMS.map(tm=>{const s=teamStat(tm),ld=leadName(tm);
+      const line=s.risk?`<span class="u-st ${s.risk.h==="red"?"bad":"warn"}">${esc(L("يحتاج متابعة: ","Needs attention: "))}<span dir="auto">${esc(s.risk.k.title)}</span></span>`:(s.n?`<span class="u-st ok">${esc(L("كل المؤشرات في المسار","All KPIs on track"))}</span>`:`<span class="u-st none">${esc(L("ما فيه مهام مربوطة بالمؤشرات بعد","No tasks linked to KPIs yet"))}</span>`);
+      return`<li><button type="button" class="u-tm" data-hm-dept="${esc(tm)}" style="--tc:${TC[tm]}"><span class="u-tm-h"><b>${esc(tName(tm))}</b>${ld?`<small dir="auto">${esc(L("رئيس القسم: ","Head: ")+ld)}</small>`:""}</span><span class="u-tm-p"><b class="num">${s.p}%</b><small>${esc(L("من مهام المؤشرات أُنجزت","of KPI tasks done"))}</small></span><span class="u-bar" aria-hidden="true"><i style="width:${s.p}%"></i></span><span class="u-tm-k"><span><b class="num">${s.open}</b> ${esc(L("مفتوحة","open"))}</span><span${s.late?' class="bad"':""}><b class="num">${s.late}</b> ${esc(L("متأخرة","late"))}</span><span><b class="num">${s.ks.length}</b> ${esc(L("مؤشرات","KPIs"))}</span></span>${line}</button></li>`}).join("");
+    h+=`<section class="u-sec u-sec-plain" aria-labelledby="uTmH"><div class="u-sh"><h2 id="uTmH">${esc(L("الأقسام هذي الفترة","Teams this period"))}</h2></div><ul class="u-tms">${cards}</ul></section>`}
+  /* library + whatever is live (events, polls, training) */
+  const fs=(S.files||[]).slice().sort((a,b)=>(b.updatedAt||b.createdAt||"").localeCompare(a.updatedAt||a.createdAt||"")).slice(0,4);
+  const lib=`<section class="u-sec" aria-labelledby="uLbH"><div class="u-sh"><h2 id="uLbH">${esc(L("آخر ما أُضيف في المكتبة","New in the library"))}</h2></div>${fs.length?`<ul class="u-list">${fs.map(f=>`<li><button type="button" class="u-row" data-hm-lib="${esc(f.name||"")}"><span class="u-row-t" dir="auto">${esc(f.name||"")}</span><span class="u-row-m"><small class="num">${esc((()=>{try{return hmWhen(f.updatedAt||f.createdAt||"")}catch(e){return""}})())}</small></span></button></li>`).join("")}</ul>`:`<div class="u-zero"><b>${esc(L("المكتبة فاضية","The library is empty"))}</b><span>${esc(L("أي ملف ينرفع في «المكتبة» بيطلع هني.","Files added to the library show here."))}</span></div>`}</section>`;
+  const live=[];if(old){const cel=old.querySelector(".hm-cel");if(cel&&cel.querySelector("li"))live.push(cel.outerHTML);const pl=old.querySelector(".pl-card");if(pl)live.push(pl.outerHTML);const em=old.querySelector(".emr-hc");if(em&&em.querySelector("li"))live.push(em.outerHTML)}
+  h+=`<div class="u-g2">${lib}${live.length?`<div class="u-live">${live.join("")}</div>`:""}</div>`;
+  return h}
+renderHome=function(){const r=_rh.apply(this,arguments);try{if(S.view==="home"){const w=$("#homeWrap");if(w){const old=document.createElement("div");old.innerHTML=w.innerHTML;w.innerHTML=homeHTML(old);w.classList.add("u-home");try{fillNames(w)}catch(e){}try{paintAvp(w)}catch(e){}}}}catch(e){console.error(e)}return r};
+document.addEventListener("submit",e=>{const f=e.target.closest&&e.target.closest("[data-u-qa]");if(!f)return;e.preventDefault();const v=f.querySelector("input").value.trim();if(!v)return;f.querySelector("input").value="";openTask(null,{status:"todo",team:myRost().team||"content",assignees:[S.me],title:v})});
+
+/* ---------- keyboard shortcuts (like Linear / Gmail): N, G then H/M/C/L, / and ? ---------- */
+const KEYS=[["Ctrl K","/",L("بحث في كل شي","Search everything")],["N","",L("مهمة جديدة","New task")],["G","H",L("الرئيسية","Home")],["G","M",L("مساحتي","My space")],["G","C",L("التقويم","Calendar")],["G","L",L("المكتبة","Library")],["?","",L("هالقائمة","This list")],["Esc","",L("إغلاق النافذة","Close the window")]];
+function openKeys(){let d=$("#uKeys");if(!d){d=document.createElement("dialog");d.id="uKeys";d.setAttribute("aria-labelledby","uKeysH");document.body.appendChild(d);d.addEventListener("click",e=>{if(e.target===d||e.target.closest("[data-close]"))d.close()})}
+  d.innerHTML=`<div class="dlg"><div class="dlg-head"><h2 id="uKeysH">${esc(L("اختصارات لوحة المفاتيح","Keyboard shortcuts"))}</h2><button type="button" class="btn icon ghost x" data-close aria-label="${esc(t("close"))}"><svg class="i" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div><div class="dlg-body"><table class="u-keys"><tbody>${KEYS.map(([a,b,l])=>`<tr><td>${esc(l)}</td><td dir="ltr"><kbd>${esc(a)}</kbd>${b?`${a==="G"?" ":" / "}<kbd>${esc(b)}</kbd>`:""}</td></tr>`).join("")}</tbody></table></div></div>`;
+  d.showModal();const f=d.querySelector("[data-close]");f&&f.focus()}
+let gAt=0;
+document.addEventListener("keydown",e=>{if(e.defaultPrevented||e.ctrlKey||e.metaKey||e.altKey)return;const a=document.activeElement;if(a&&(a.isContentEditable||/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName)))return;if(document.querySelector("dialog[open]")||($("#uMtg")&&!$("#uMtg").hidden))return;
+  const k=(e.key||"").toLowerCase(),nav=v=>{const n=$(`.nav-item[data-view="${v}"]`);n&&n.click()};
+  if(Date.now()-gAt<1200){gAt=0;if(k==="h"){e.preventDefault();nav("home")}else if(k==="m"){e.preventDefault();nav("me")}else if(k==="c"){e.preventDefault();const n=$(".nv-cal");n&&n.click()}else if(k==="l"){e.preventDefault();nav("files")}return}
+  if(k==="g"){gAt=Date.now();return}
+  if(k==="/"){e.preventDefault();const b=$("#qsBtn");b&&b.click();return}
+  if(e.key==="?"){e.preventDefault();openKeys();return}
+  if(k==="n"&&S.canWrite&&!S.noDb){e.preventDefault();openTask(null,{status:"todo",team:(TEAMS.includes(S.team)&&S.view==="board")?S.team:(myRost().team||"content"),assignees:[S.me]})}});
+
+/* ---------- one door per action on the board and the calendar ---------- */
+function oneDoor(){const ub=$("#uMtgBtn");if(ub)ub.remove();document.body.classList.toggle("u-dept",S.view==="board"&&TEAMS.includes(S.team));
+  if(S.view==="board"&&TEAMS.includes(S.team)){const ml=$("#projHead .dept-banner .meta-line");if(ml&&!ml.dataset.u2){ml.dataset.u2="1";const s=teamStat(S.team);
+    ml.innerHTML=`<span>${esc(L("لوحة القسم","Team board"))}</span><span class="num">${esc(L(`مؤشرات القسم: ${s.p}% (${s.d} من ${s.n} مهام)`,`Team KPIs: ${s.p}% (${s.d} of ${s.n} tasks)`))}</span>${s.late?`<span class="late-txt num">${esc(L(`${s.late} متأخرة`,`${s.late} late`))}</span>`:""}`}}}
+const _r2=render;render=function(){const r=_r2.apply(this,arguments);try{relabel2();oneDoor()}catch(e){}return r};
+try{buildNav();buildSearch();oneDoor()}catch(e){console.error(e)}
+
+/* ---------- tour that matches the new layout ---------- */
+try{STR.ar.uT1T="ابحث عن أي شي";STR.ar.uT1D="مهمة، اجتماع، شخص أو ملف. اضغط هني أو Ctrl + K.";STR.ar.uT2T="القائمة";STR.ar.uT2D="كل صفحة لها باب واحد هني: الرئيسية، مساحتي، الرسائل، التقويم، المكتبة والجهات.";STR.ar.uT3T="الأقسام";STR.ar.uT3D="لوحة كل قسم بمؤشراته ومهامه، ووضع الاجتماع لعرض المؤشرات في الاجتماع.";STR.ar.uT4T="مهمة بسرعة";STR.ar.uT4D="اكتب عنوان المهمة هني واضغط Enter، أو اضغط N من أي صفحة.";STR.ar.uT5T="قائمة صورتك";STR.ar.uT5D="ملفك والإعدادات واللغة والاختصارات وتسجيل الخروج.";
+  STR.en.uT2T="The menu";STR.en.uT2D="Every page has one door here: Home, My space, Messages, Calendar, Library and Entities.";STR.en.uT3T="Teams";STR.en.uT3D="Each team's board with its KPIs and tasks, plus meeting mode for showing KPIs in a meeting.";STR.en.uT4T="Quick task";STR.en.uT4D="Type a task title here and press Enter, or press N on any page.";STR.en.uT5T="Your photo menu";STR.en.uT5D="Profile, settings, language, shortcuts and sign out.";
+  TOUR.splice(0,TOUR.length,{sel:"#qsBtn",t:"uT1T",d:"uT1D"},{sel:".sg-topnav",t:"uT2T",d:"uT2D"},{sel:".u-ngrp",t:"uT3T",d:"uT3D"},{sel:"#uQa",t:"uT4T",d:"uT4D"},{sel:"#meBtn",t:"uT5T",d:"uT5D"})}catch(e){console.error(e)}
+
+})();
 boot();
 })();
 </script>
