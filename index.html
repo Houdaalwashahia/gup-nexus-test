@@ -333,6 +333,109 @@ html[data-theme="dark"] .u-qa,html[data-theme="dark"] #qsBtn.u-qs{border-color:v
 html[data-theme="dark"] .u-qa .input::placeholder{color:#98A1B5}
 html[data-theme="dark"] .u-tm-p b{filter:brightness(1.45)}
 
+
+/* ===== GUP stage 3 (test copy): Asana-style look ===== */
+html.u3:not([data-theme="dark"]){--fg:#1E1F21;--muted:#6D6E6F;--line:#EDEAE9;--surface:#FFFFFF;--surface-2:#F5F3F3;--bg:#FFFFFF;--u-fg:#1E1F21;--u-mu:#6D6E6F;--u-ln:#EDEAE9;--u-sf:#FFFFFF;--u-sf2:#F5F3F3;--u-ink:#1E1F21;--u-muted:#6D6E6F;--u-line:#EDEAE9;--u-bg:#FFFFFF;--u-blue:#4573D2;--u-blue-d:#3A5FB0;--u-blue-s:#EEF2FB}
+html.u3{--u3-coral:#F06A6A;--u3-side:#2E2E30;--u3-side-h:#3D3E40;--u3-side-on:#4A4B4D;--u3-side-t:#F5F4F3;--u3-side-m:#A2A0A2}
+html.u3 body{background:var(--bg,#fff)!important;color:var(--fg)}
+html.u3 #mainContent{background:var(--bg,#fff)!important}
+/* ---------- dark sidebar ---------- */
+html.u3 #sidebar{background:var(--u3-side)!important;border:0!important;color:var(--u3-side-t)}
+html.u3 #sidebar .side-brand{border:0!important;padding:14px 16px 6px!important}
+html.u3 #sidebar .brand-name{color:#fff!important;font-family:Inter,"IBM Plex Sans Arabic",sans-serif!important;font-size:16px!important}
+html.u3 #sidebar .brand-sub{color:var(--u3-side-m)!important}
+html.u3 #sidebar .side-close{color:#fff!important}
+html.u3 .u3-hide,html.u3 #sidebar .u3-hide{display:none!important}
+.u3-cr-wrap{padding:8px 16px 12px}
+.u3-cr{display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 16px 0 14px;border:0;border-radius:17px;background:var(--u3-coral);color:#fff;font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+.u3-cr:hover{background:#E85A5A}.u3-cr:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.u3-cr .u-ic{width:16px;height:16px;stroke-width:2.4}
+html.u3 .u-side .u-nav .nav-item,html.u3 .u-side .sg-adm .nav-item,html.u3 #sidebar .nav-item{color:var(--u3-side-t)!important;background:none!important;font-weight:500!important}
+html.u3 .u-side .u-nav .nav-item .u-nav-ic,html.u3 #sidebar .nav-item svg{color:var(--u3-side-t)!important}
+html.u3 .u-side .u-nav .nav-item:hover,html.u3 #sidebar .nav-item:hover{background:var(--u3-side-h)!important}
+html.u3 .u-side .u-nav .nav-item[aria-current="page"],html.u3 .u-side .u-nav .nav-item.active,html.u3 #sidebar .nav-item[aria-current="page"],html.u3 #sidebar .nav-item.active{background:var(--u3-side-on)!important;color:#fff!important;font-weight:600!important}
+html.u3 .u-side .u-nav .nav-item[aria-current="page"]::before,html.u3 .u-side .u-nav .nav-item.active::before{display:none!important}
+html.u3 .u-side .u-nav .nav-item:focus-visible,html.u3 .u-gh:focus-visible{outline:2px solid #fff!important}
+html.u3 .u-ngrp{border-top:0!important;margin-top:8px!important;padding-top:4px!important}
+html.u3 .u-gh,.u3-gh{color:var(--u3-side-m)!important;font-size:12px!important;font-weight:600!important}
+.u3-gh{padding:10px 18px 4px}
+html.u3 .u-gh:hover{color:#fff!important}
+html.u3 .u-side .ddot{border-radius:4px!important;width:14px!important;height:14px!important}
+.u3-shdot{background:#7A7B7D}
+html.u3 #sidebar .sg-adm{border-top:1px solid #4A4B4D!important}
+html.u3 #sidebar .sg-admbtn{color:var(--u3-side-t)!important;background:none!important}
+html.u3 #sidebar .lv-pill,html.u3 #sidebar .dm-pill{background:var(--u3-coral)!important;color:#fff!important}
+/* ---------- white top bar ---------- */
+html.u3 .topbar{background:#fff!important;color:var(--fg)!important;border-bottom:1px solid var(--line)!important;box-shadow:none!important}
+html.u3[data-theme="dark"] .topbar{background:var(--surface)!important}
+html.u3 .topbar-in{height:56px!important}
+html.u3 .topbar .btn.icon,html.u3 .topbar .menu-btn,html.u3 .topbar .nav-back{color:var(--muted)!important}
+html.u3 #crumb{color:var(--fg)!important;font-size:18px!important;font-weight:600}
+html.u3 #crumb *{color:inherit!important}
+html.u3 #qsBtn.u-qs{order:0;margin-inline:auto!important;min-width:min(440px,40vw)!important;height:36px!important;border-radius:18px!important;background:#F5F3F3!important;border:1px solid #E8E5E4!important;color:var(--muted)!important}
+html.u3[data-theme="dark"] #qsBtn.u-qs{background:var(--surface-2)!important;border-color:var(--line)!important}
+html.u3 .lvq-btn{background:#FFF1F1!important;color:#B42318!important;border:1px solid #F7C9C9!important;border-radius:16px!important}
+/* ---------- home ---------- */
+html.u3 #homeWrap.u-home{max-width:1120px;margin:0 auto;gap:20px}
+.u3-hello{text-align:center;padding:18px 0 4px}
+.u3-date{margin:0;color:var(--muted);font-size:14px}.u3-date .u3-hj{margin-inline-start:12px;padding-inline-start:12px;border-inline-start:1px solid var(--line)}
+.u3-hello h1{margin:4px 0 14px;font-size:32px;font-weight:500;color:var(--fg);letter-spacing:0}
+.u3-stats{width:fit-content;margin-inline:auto!important;display:flex;align-items:center;gap:12px;margin:0;padding:8px 20px;border-radius:22px;background:#F5F3F3;color:var(--muted);font-size:13px}
+html.u3[data-theme="dark"] .u3-stats{background:var(--surface-2)}
+.u3-stats b{font-size:17px;color:var(--fg);margin-inline-end:2px}.u3-stats i{width:1px;height:16px;background:#D9D5D4}.u3-stats .u-ic{width:16px;height:16px}
+.u3-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start}
+@media (max-width:900px){.u3-row{grid-template-columns:1fr}}
+.u3-card,.u3-live .hm-card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:20px 22px;margin:0!important;box-shadow:none!important}
+.u3-ch{display:flex;align-items:center;gap:12px;margin:0 0 12px}.u3-ch h2{margin:0;font-size:19px;font-weight:600;color:var(--fg)}
+.u3-av{width:36px!important;height:36px!important;font-size:14px!important;flex:none}
+.u3-per{margin-inline-start:auto;color:var(--muted);font-size:13px}
+.u3-link{margin-inline-start:auto;background:none;border:0;padding:4px 6px;border-radius:6px;color:#4573D2;font:inherit;font-size:13px;font-weight:600;cursor:pointer}.u3-link:hover{background:#EEF2FB}
+.u3-tabs{display:flex;gap:20px;border-bottom:1px solid var(--line);margin:0 0 4px}
+.u3-tab{background:none;border:0;border-bottom:2px solid transparent;padding:0 0 9px;margin-bottom:-1px;font:inherit;font-size:13px;color:var(--muted);cursor:pointer}
+.u3-tab.on{color:var(--fg);font-weight:600;border-bottom-color:var(--fg)}.u3-tab:focus-visible{outline:2px solid #4573D2;outline-offset:2px}
+.u3-add{display:flex;align-items:center;gap:10px;min-height:46px;padding:0 4px;border-bottom:1px solid #F1EFEE;color:var(--muted)}
+.u3-add .u-ic{width:16px;height:16px}
+.u3-add input{flex:1;border:0;background:none;font:inherit;font-size:14px;color:var(--fg);height:44px;padding:0}.u3-add input::placeholder{color:#6D6E6F;opacity:1}.u3-add input:focus{outline:none}
+.u3-add:focus-within{border-bottom-color:#4573D2}
+.u3-list{list-style:none;margin:0;padding:0}.u3-list li{border-bottom:1px solid #F1EFEE}
+html.u3[data-theme="dark"] .u3-list li,html.u3[data-theme="dark"] .u3-add{border-color:var(--line)}
+.u3-tr,.u3-team,.u3-mt{display:flex;align-items:center;gap:10px;width:100%;min-height:48px;padding:8px 4px;background:none;border:0;border-radius:6px;font:inherit;color:var(--fg);text-align:start;cursor:pointer}
+.u3-tr:hover,.u3-team:hover,.u3-mt:hover{background:#F9F8F8}
+html.u3[data-theme="dark"] .u3-tr:hover,html.u3[data-theme="dark"] .u3-team:hover,html.u3[data-theme="dark"] .u3-mt:hover{background:var(--surface-2)}
+.u3-tr:focus-visible,.u3-team:focus-visible,.u3-mt:focus-visible{outline:2px solid #4573D2;outline-offset:1px}
+.u3-ck{width:18px!important;height:18px!important;color:#9A9897;stroke-width:1.6}.u3-ck.on{color:#58A182}
+.u3-tt{flex:1;min-width:0;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.u3-pill{flex:none;font-size:12px;font-weight:600;padding:3px 10px;border-radius:12px;background:#EFEDEC;color:#5C5A59}
+.u3-pill.prog{background:#FFF1D6;color:#8A5A00}.u3-pill.rev{background:#E9E3FB;color:#5B3FBF}.u3-pill.done{background:#E1F3EA;color:#1F6B47}
+.u3-due{flex:none;width:96px;text-align:end;font-size:13px;color:var(--muted)}.u3-due.late{color:#C92F54;font-weight:600}.u3-due.today{color:#B45309;font-weight:600}
+.u3-more,.u3-foot{margin:10px 4px 0;font-size:12px;color:var(--muted)}
+.u3-zero{display:flex;flex-direction:column;gap:4px;padding:22px 4px;font-size:13px;color:var(--muted)}.u3-zero b{font-size:14px;color:var(--fg)}
+.u3-ti{flex:none;width:44px;height:44px;border-radius:10px;background:var(--tc);color:#fff;font-size:18px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.u3-tn{flex:1;min-width:0;display:flex;flex-direction:column}.u3-tn b{font-weight:600;font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.u3-tn small{font-size:13px;color:var(--muted)}
+.u3-pc{flex:none;font-size:22px;font-weight:700;color:var(--tc)}
+html.u3[data-theme="dark"] .u3-pc{filter:brightness(1.5)}
+.u3-md{flex:none;width:150px;display:flex;flex-direction:column}.u3-md b{font-size:14px;font-weight:600}.u3-md small{font-size:13px;color:var(--muted);text-align:start}
+.u3-an{display:flex;align-items:flex-start;gap:12px;background:#FFF6E5;border-radius:10px;padding:16px 18px;color:#5C4400}.u3-an p{margin:0;font-size:14px;line-height:1.7}.u3-an .u-ic{color:#8A5A00;margin-top:3px}
+html.u3[data-theme="dark"] .u3-an{background:#3A3020;color:#F5DFA8}
+/* ---------- the same calm look on every page ---------- */
+html.u3 .panel,html.u3 .hm-card,html.u3 .dash-card,html.u3 .tl-b{border-color:var(--line)!important;border-radius:10px!important;box-shadow:none!important}
+html.u3 .view-head h1,html.u3 .dept-banner h1{font-size:24px!important;font-weight:600!important}
+html.u3 .dept-banner{border-inline-start-width:4px!important}
+html.u3 body .btn.primary{background:#4573D2!important;border-color:#4573D2!important}
+html.u3 body .btn.primary:hover{background:#3A5FB0!important;border-color:#3A5FB0!important}
+html.u3 body .btn{border-radius:6px!important}
+html.u3 .seg{background:#F5F3F3!important;border-radius:8px!important;border:0!important;padding:3px!important}
+html.u3 .seg button{border:0!important;border-radius:6px!important;background:none!important;color:var(--muted)!important;font-weight:500!important}
+html.u3 .seg button[aria-pressed="true"]{background:#fff!important;color:var(--fg)!important;font-weight:600!important;box-shadow:0 1px 2px rgba(30,31,33,.12)!important}
+html.u3[data-theme="dark"] .seg{background:var(--surface-2)!important}html.u3[data-theme="dark"] .seg button[aria-pressed="true"]{background:var(--surface)!important}
+html.u3 .input,html.u3 select.input,html.u3 textarea.input{border-color:#CFCBCB!important}
+html.u3 .input:focus,html.u3 select.input:focus,html.u3 textarea.input:focus{border-color:#4573D2!important;box-shadow:0 0 0 2px rgba(69,115,210,.18)!important}
+html.u3 .u-mm{border-radius:10px!important;border-color:var(--line)!important}
+html.u3 .u-mm button:hover,html.u3 .u-mm button:focus-visible{background:#F5F3F3!important}
+html.u3[data-theme="dark"] .u-mm button:hover,html.u3[data-theme="dark"] .u-mm button:focus-visible{background:var(--surface-2)!important}
+.u3-cm{min-width:220px}
+@media (prefers-reduced-motion:reduce){.u3-cr{transition:none}}
+
 </style>
 </head><body>
 <script>(function(){try{var q=new URLSearchParams(location.search).get("ds");if(q!==null)localStorage.setItem("nx.ds",q);if(localStorage.getItem("nx.ds")!=="0")document.documentElement.classList.add("ds")}catch(e){}})();</script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.117.3/dist/umd/supabase.js"></script>
@@ -10307,6 +10410,109 @@ try{buildNav();buildSearch();oneDoor()}catch(e){console.error(e)}
 try{STR.ar.uT1T="ابحث عن أي شي";STR.ar.uT1D="مهمة، اجتماع، شخص أو ملف. اضغط هني أو Ctrl + K.";STR.ar.uT2T="القائمة";STR.ar.uT2D="كل صفحة لها باب واحد هني: الرئيسية، مساحتي، الرسائل، التقويم، المكتبة والجهات.";STR.ar.uT3T="الأقسام";STR.ar.uT3D="لوحة كل قسم بمؤشراته ومهامه، ووضع الاجتماع لعرض المؤشرات في الاجتماع.";STR.ar.uT4T="مهمة بسرعة";STR.ar.uT4D="اكتب عنوان المهمة هني واضغط Enter، أو اضغط N من أي صفحة.";STR.ar.uT5T="قائمة صورتك";STR.ar.uT5D="ملفك والإعدادات واللغة والاختصارات وتسجيل الخروج.";
   STR.en.uT2T="The menu";STR.en.uT2D="Every page has one door here: Home, My space, Messages, Calendar, Library and Entities.";STR.en.uT3T="Teams";STR.en.uT3D="Each team's board with its KPIs and tasks, plus meeting mode for showing KPIs in a meeting.";STR.en.uT4T="Quick task";STR.en.uT4D="Type a task title here and press Enter, or press N on any page.";STR.en.uT5T="Your photo menu";STR.en.uT5D="Profile, settings, language, shortcuts and sign out.";
   TOUR.splice(0,TOUR.length,{sel:"#qsBtn",t:"uT1T",d:"uT1D"},{sel:".sg-topnav",t:"uT2T",d:"uT2D"},{sel:".u-ngrp",t:"uT3T",d:"uT3D"},{sel:"#uQa",t:"uT4T",d:"uT4D"},{sel:"#meBtn",t:"uT5T",d:"uT5D"})}catch(e){console.error(e)}
+
+
+/* ===== GUP stage 3 (test copy): Asana-style look, chosen by Huda on Dec 26 ===== */
+document.documentElement.classList.add("u3");
+IC.check='<circle cx="12" cy="12" r="8.5"/><path d="m8.5 12 2.5 2.5 4.5-5"/>';
+const firstLetter=tm=>{const n=String(t(TEAMKEY[tm])||"").replace(/^فريق\s+/,"").replace(/^ال/,"");return n.charAt(0)||"•"};
+
+/* ---------- sidebar: «إنشاء» on top, then pages, teams and sources ---------- */
+function buildNav3(){const sb=$("#sidebar");if(!sb||sb.dataset.u3)return;const top=sb.querySelector(".sg-topnav");if(!top)return;sb.dataset.u3="1";
+  top.insertAdjacentHTML("beforebegin",`<div class="u3-cr-wrap"><button type="button" class="u3-cr" id="u3Create" aria-haspopup="menu" aria-expanded="false">${ico("plus")}<span id="u3CrL">${esc(L("إنشاء","Create"))}</span></button></div>`);
+  const me=$("#navMe");if(me)me.classList.add("u3-hide");
+  const home=top.querySelector('.nav-item[data-view="home"]');
+  if(home)home.insertAdjacentHTML("afterend",`<button type="button" class="nav-item u3-mine" data-u3-mine>${ico("check","u-nav-ic")}<span id="u3MineL">${esc(L("مهامي","My tasks"))}</span></button>`);
+  const lib=top.querySelector('.nav-item[data-view="files"]'),ent=top.querySelector('.nav-item[data-view="entities"]');
+  const src=document.createElement("section");src.className="u-ngrp u3-src";src.innerHTML=`<div class="u3-gh" id="u3SrcL">${esc(L("المصادر","Resources"))}</div><nav class="side-nav u-nav" aria-labelledby="u3SrcL"></nav>`;
+  const sn=src.querySelector("nav");lib&&sn.appendChild(lib);ent&&sn.appendChild(ent);
+  const grp=sb.querySelector(".u-ngrp");(grp||top).after(src);
+  /* the shared space sits right after the three teams, meeting mode last */
+  const dn=$("#uDeptNav"),sh=dn&&dn.querySelector('.nav-item[data-view="shared"]');if(sh)sh.insertAdjacentHTML("afterbegin",'<i class="ddot u3-shdot" aria-hidden="true"></i>');
+  markMine()}
+function markMine(){const b=$(".u3-mine");if(!b)return;const on=S.view==="mine";b.classList.toggle("active",on);on?b.setAttribute("aria-current","page"):b.removeAttribute("aria-current");
+  if(on){const h=$('.sg-topnav .nav-item[data-view="home"]');if(h){h.classList.remove("active");h.removeAttribute("aria-current")}}}
+document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-u3-mine]");if(!b)return;e.preventDefault();const n=document.querySelector('.nav-hid[data-view="mine"]');if(n)n.click();else{S.view="mine";try{store.set("ws.view","mine")}catch(x){}render()}});
+
+/* ---------- «إنشاء» menu: the one place to start something new ---------- */
+const cm=document.createElement("div");cm.className="u-mm u3-cm";cm.hidden=true;cm.setAttribute("role","menu");document.body.appendChild(cm);
+function cItems(){const wr=S.canWrite&&!S.noDb,it=[];if(wr)it.push(["task","ri-checkbox-circle-line",L("مهمة","Task")],["meet","ri-calendar-event-line",L("اجتماع","Meeting")]);
+  if(wr&&$("#annBtn"))it.push(["ann","ri-megaphone-line",L("إعلان للفريق","Team announcement")]);if(wr&&$("#uploadBtn"))it.push(["file","ri-upload-2-line",L("ملف في المكتبة","File in the library")]);return it}
+function openCM(){const b=$("#u3Create");if(!b)return;const its=cItems();if(!its.length){toast(L("ما عندك صلاحية الإضافة","You can't add items"));return}
+  cm.innerHTML=its.map(([k,i,l])=>`<button type="button" role="menuitem" data-u3-c="${k}"><i class="${i}" aria-hidden="true"></i><span>${esc(l)}</span></button>`).join("");
+  const r=b.getBoundingClientRect();cm.hidden=false;cm.style.top=(r.bottom+6)+"px";if(document.documentElement.dir!=="ltr"){cm.style.right=Math.max(8,innerWidth-r.right)+"px";cm.style.left="auto"}else{cm.style.left=Math.max(8,r.left)+"px";cm.style.right="auto"}
+  b.setAttribute("aria-expanded","true");const f=cm.querySelector("button");f&&f.focus()}
+function closeCM(focus){if(cm.hidden)return;cm.hidden=true;const b=$("#u3Create");if(b){b.setAttribute("aria-expanded","false");if(focus)b.focus()}}
+document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("#u3Create");if(b){e.preventDefault();cm.hidden?openCM():closeCM(true);return}if(!cm.hidden&&!e.target.closest(".u3-cm"))closeCM(false)});
+cm.addEventListener("keydown",e=>{const bs=[...cm.querySelectorAll("button")],i=bs.indexOf(document.activeElement);if(e.key==="Escape"){e.preventDefault();closeCM(true)}else if(e.key==="ArrowDown"){e.preventDefault();bs[(i+1)%bs.length].focus()}else if(e.key==="ArrowUp"){e.preventDefault();bs[(i-1+bs.length)%bs.length].focus()}else if(e.key==="Tab")closeCM(false)});
+cm.addEventListener("click",e=>{const b=e.target.closest("[data-u3-c]");if(!b)return;const k=b.dataset.u3C;closeCM(false);
+  if(k==="task")openTask(null,{status:"todo",team:(TEAMS.includes(S.team)&&S.view==="board")?S.team:(myRost().team||"content"),assignees:[S.me]});
+  else if(k==="meet"){const n=$("#newMeetBtn");if(n)n.click()}
+  else if(k==="ann"){const n=$("#annBtn");if(n)n.click()}
+  else if(k==="file"){const n=$('.nav-item[data-view="files"]');if(n)n.click();setTimeout(()=>{const u=$("#uploadBtn");u&&u.click()},150)}});
+
+/* ---------- photo menu: «مساحتي» moves here, it has no other door now ---------- */
+const _mItems2=mItems;mItems=function(){const a=_mItems2();a.unshift(["space","ri-user-3-line",L("مساحتي","My space")]);return a};
+mm.addEventListener("click",e=>{const b=e.target.closest('[data-u-mm="space"]');if(!b)return;const n=$("#navMe");if(n)n.click()});
+
+/* ---------- top bar: page title, search in the middle, then notifications and photo ---------- */
+function buildTop3(){const q=$("#qsBtn"),cr=$("#crumb");if(!q||!cr||q.dataset.u3)return;q.dataset.u3="1";cr.after(q);
+  const tx=q.querySelector(".u-qs-t");if(tx)tx.textContent=L("ابحث عن مهمة أو اجتماع أو شخص","Search tasks, meetings, people")}
+
+/* ---------- home, laid out like Asana Home ---------- */
+if(!S.u3tab)S.u3tab="up";
+const arN=(n,one,many)=>(n===1||n>10)?one:many;
+homeHTML=function(old){const T=todayStr(),me=S.me,en=S.lang==="en",first=((meP()||{}).name||"").split(" ")[0],hr=new Date().getHours();
+  const mine=mineItems(me),open=mine.filter(i=>!i.done).sort((a,b)=>(a.due||"9999").localeCompare(b.due||"9999")),late=open.filter(i=>i.due&&i.due<T);
+  const wk=dPlus(-7),doneWk=mine.filter(i=>i.done&&(i.doneAt||"").slice(0,10)>=wk);
+  const meets=liveMeets().filter(m=>m.date>=T).sort((a,b)=>(a.date+(a.time||"")).localeCompare(b.date+(b.time||""))),wkEnd=dPlus(6),mWk=meets.filter(m=>m.date<=wkEnd).length;
+  let dl="";try{dl=new Date().toLocaleDateString(en?"en-GB":"ar-OM-u-nu-latn",{weekday:"long",day:"numeric",month:"long"})}catch(e){}
+  const hj=en?"":hijri();
+  let h=`<header class="u3-hello"><p class="u3-date">${esc(dl)}${hj?`<span class="u3-hj">${esc(hj)}</span>`:""}</p><h1 id="uHi">${esc(hr<12?L("صباح الخير","Good morning"):L("مساء الخير","Good evening"))}${first?esc((en?", ":" يا ")+first):""}</h1>
+    <p class="u3-stats">${ico("check")}<span><b class="num">${doneWk.length}</b> ${esc(en?`task${doneWk.length===1?"":"s"} done this week`:(arN(doneWk.length,"مهمة","مهام")+" أنجزتها هالأسبوع"))}</span><i aria-hidden="true"></i><span><b class="num">${mWk}</b> ${esc(en?`meeting${mWk===1?"":"s"} this week`:(arN(mWk,"اجتماع","اجتماعات")+" هالأسبوع"))}</span></p></header>`;
+  /* my tasks card with Asana's three tabs */
+  const tab=S.u3tab,list=tab==="late"?late:tab==="done"?mine.filter(i=>i.done).sort((a,b)=>(b.doneAt||"").localeCompare(a.doneAt||"")):open.filter(i=>!(i.due&&i.due<T));
+  const wr=S.canWrite&&!S.noDb,av=(($("#meAv")||{}).textContent||"").trim();
+  const rows=list.slice(0,6).map(it=>{const cd=cdLabel(it.due);let st="";try{st=stLabel(it.st,it.team)}catch(e){}
+    const att=it.k==="t"?`data-hm-open="${esc(it.id)}"`:"data-u3-mine";const cls=it.done?"done":it.st==="progress"?"prog":it.st==="review"?"rev":"todo";
+    return`<li><button type="button" class="u3-tr" ${att}>${ico("check","u3-ck"+(it.done?" on":""))}<span class="u3-tt" dir="auto">${esc(it.title||"")}</span><span class="u3-pill ${cls}">${esc(st)}</span><span class="u3-due ${it.done?"":cd.c}">${esc(it.done?L("أُنجزت","Done"):cd.l)}</span></button></li>`}).join("");
+  const empty={up:[L("ما عندك مهام قادمة","Nothing coming up"),wr?L("اكتب عنوان مهمة فوق وتنضاف لك.","Type a task title above to add one."):L("المهام اللي تنعطى لك بتطلع هني.","Tasks assigned to you show here.")],late:[L("ما عندك مهام متأخرة","Nothing late"),L("كل مهامك في وقتها.","Everything is on time.")],done:[L("ما أنجزت مهام بعد","Nothing done yet"),L("المهام اللي تخلصها بتطلع هني.","Tasks you finish show here.")]}[tab];
+  const tb=(k,l)=>`<button type="button" role="tab" class="u3-tab${tab===k?" on":""}" data-u3-tab="${k}" aria-selected="${tab===k}">${esc(l)}</button>`;
+  const more=list.length>6?`<p class="u3-more">${esc(en?`${list.length-6} more in My tasks`:`و${list.length-6} غيرها في «مهامي»`)}</p>`:"";
+  const work=`<section class="u3-card" aria-labelledby="u3MwH"><div class="u3-ch"><span class="av u3-av" aria-hidden="true" style="${esc(($("#meAv")||{getAttribute(){return""}}).getAttribute("style")||"")}">${esc(av)}</span><h2 id="u3MwH">${esc(L("مهامي","My tasks"))}</h2></div>
+    <div class="u3-tabs" role="tablist" aria-label="${esc(L("مهامي","My tasks"))}">${tb("up",L("القادمة","Upcoming"))}${tb("late",L("المتأخرة","Overdue")+(late.length?` (${late.length})`:""))}${tb("done",L("المنجزة","Completed"))}</div>
+    ${wr&&tab!=="done"?`<form class="u3-add" data-u-qa>${ico("plus")}<label class="sr-only" for="uQa">${esc(L("مهمة جديدة","New task"))}</label><input id="uQa" autocomplete="off" placeholder="${esc(L("اضغط هني لإضافة مهمة…","Click here to add a task…"))}"></form>`:""}
+    ${rows?`<ul class="u3-list">${rows}</ul>${more}`:`<div class="u3-zero"><b>${esc(empty[0])}</b><span>${esc(empty[1])}</span></div>`}</section>`;
+  /* teams card */
+  let teams="";if(S.kpis&&S.kpis.length){teams=TEAMS.map(tm=>{const s=teamStat(tm);
+      const sub=[en?`${s.open} open`:hmT(s.open,"مهمة وحدة مفتوحة","مهمتين مفتوحتين","{n} مهام مفتوحة"),s.late?(en?`${s.late} late`:`${s.late} متأخرة`):""].filter(Boolean).join(en?", ":"، ");
+      return`<li><button type="button" class="u3-team" data-hm-dept="${esc(tm)}" style="--tc:${TC[tm]}"><span class="u3-ti" aria-hidden="true">${esc(firstLetter(tm))}</span><span class="u3-tn"><b>${esc(tName(tm))}</b><small>${esc(sub)}</small></span><span class="u3-pc num" title="${esc(L("من مهام المؤشرات أُنجزت","of KPI tasks done"))}">${s.p}%</span></button></li>`}).join("")}
+  const per=(()=>{try{const p=String(curPeriod());const y=p.slice(0,4),hf=p.slice(-1);return en?(hf==="1"?"First half ":"Second half ")+y:(hf==="1"?"النصف الأول ":"النصف الثاني ")+y}catch(e){return""}})();
+  const tcard=`<section class="u3-card" aria-labelledby="u3TmH"><div class="u3-ch"><h2 id="u3TmH">${esc(L("الأقسام","Teams"))}</h2>${per?`<small class="u3-per">${esc(per)}</small>`:""}</div>${teams?`<ul class="u3-list">${teams}</ul><p class="u3-foot">${esc(L("النسبة: كم أُنجز من مهام مؤشرات القسم في هالفترة.","Share of the team's KPI tasks done this period."))}</p>`:`<div class="u3-zero"><b>${esc(L("ما فيه مؤشرات للفترة","No KPIs this period"))}</b><span>${esc(L("تنضاف المؤشرات من لوحة كل قسم.","KPIs are added from each team's board."))}</span></div>`}</section>`;
+  h+=`<div class="u3-row">${work}${tcard}</div>`;
+  /* meetings + announcement */
+  const mrows=meets.slice(0,3).map(m=>{const rn=roomName(m.roomId)||m.place||"";return`<li><button type="button" class="u3-mt" data-meet-open="${esc(m.id)}"><span class="u3-md"><b>${esc(dayWord(m.date))}</b><small class="num" dir="ltr">${esc(t12(m.time))}</small></span><span class="u3-tn"><b dir="auto">${esc(m.title||t("tabMeet"))}</b>${rn?`<small dir="auto">${esc(rn)}</small>`:""}</span></button></li>`}).join("");
+  const mcard=`<section class="u3-card" aria-labelledby="u3MtH"><div class="u3-ch"><h2 id="u3MtH">${esc(L("الاجتماعات القادمة","Upcoming meetings"))}</h2></div>${mrows?`<ul class="u3-list">${mrows}</ul>`:`<div class="u3-zero"><b>${esc(L("ما فيه اجتماعات قادمة","No upcoming meetings"))}</b><span>${esc(L("الاجتماعات وحجز القاعات في «التقويم».","Meetings and room booking live in Calendar."))}</span></div>`}</section>`;
+  const an=(()=>{try{return annList()}catch(e){return[]}})(),a0=an[0];
+  const acard=`<section class="u3-card" aria-labelledby="u3AnH"><div class="u3-ch"><h2 id="u3AnH">${esc(L("آخر إعلان","Latest announcement"))}</h2><button type="button" class="u3-link" data-ann-list>${esc(an.length>1?(en?`All ${an.length}`:`الكل (${an.length})`):L("الإعلانات","Announcements"))}</button></div>${a0?`<div class="u3-an">${ico("ann")}<p dir="auto">${esc((a0.text||"").slice(0,220))}</p></div>`:`<div class="u3-zero"><b>${esc(L("ما فيه إعلانات جديدة","No new announcements"))}</b></div>`}</section>`;
+  h+=`<div class="u3-row">${mcard}${acard}</div>`;
+  /* events, polls, training and new files only when there is something */
+  const live=[];if(old){const cel=old.querySelector(".hm-cel");if(cel&&cel.querySelector("li"))live.push(cel.outerHTML);const pl=old.querySelector(".pl-card");if(pl)live.push(pl.outerHTML);const em=old.querySelector(".emr-hc");if(em&&em.querySelector("li"))live.push(em.outerHTML)}
+  const fs=(S.files||[]).slice().sort((a,b)=>(b.updatedAt||b.createdAt||"").localeCompare(a.updatedAt||a.createdAt||"")).slice(0,4);
+  if(fs.length)live.push(`<section class="u3-card" aria-labelledby="u3LbH"><div class="u3-ch"><h2 id="u3LbH">${esc(L("آخر ما أُضيف في المكتبة","New in the library"))}</h2></div><ul class="u3-list">${fs.map(f=>`<li><button type="button" class="u3-tr" data-hm-lib="${esc(f.name||"")}">${ico("lib","u3-ck")}<span class="u3-tt" dir="auto">${esc(f.name||"")}</span><span class="u3-due">${esc((()=>{try{return hmWhen(f.updatedAt||f.createdAt||"")}catch(e){return""}})())}</span></button></li>`).join("")}</ul></section>`);
+  if(live.length)h+=`<div class="u3-row u3-live">${live.join("")}</div>`;
+  return h};
+document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-u3-tab]");if(!b)return;S.u3tab=b.dataset.u3Tab;renderHome();const n=document.querySelector(`[data-u3-tab="${S.u3tab}"]`);n&&n.focus()});
+
+/* ---------- labels follow the language, the active item follows the page ---------- */
+function relabel3(){const c=$("#u3CrL");if(c)c.textContent=L("إنشاء","Create");const m=$("#u3MineL");if(m)m.textContent=L("مهامي","My tasks");const s=$("#u3SrcL");if(s)s.textContent=L("المصادر","Resources");const q=$("#qsBtn .u-qs-t");if(q)q.textContent=L("ابحث عن مهمة أو اجتماع أو شخص","Search tasks, meetings, people")}
+const _r3=render;render=function(){const r=_r3.apply(this,arguments);try{relabel3();markMine()}catch(e){}return r};
+try{buildNav3();buildTop3();relabel3()}catch(e){console.error(e)}
+
+/* ---------- tour for the new look ---------- */
+try{STR.ar.uT2T="القائمة";STR.ar.uT2D="كل صفحة لها باب واحد: الرئيسية، مهامي، الرسائل، التقويم، والأقسام، والمصادر.";STR.ar.uT6T="إنشاء";STR.ar.uT6D="من هني تبدأ أي شي جديد: مهمة، اجتماع، إعلان أو ملف.";STR.ar.uT5D="مساحتك، والإعدادات، واللغة، والاختصارات، وتسجيل الخروج.";
+  STR.en.uT2D="Each page has one door: Home, My tasks, Messages, Calendar, the teams and resources.";STR.en.uT6T="Create";STR.en.uT6D="Start anything new here: a task, a meeting, an announcement or a file.";STR.en.uT5D="Your space, settings, language, shortcuts and sign out.";
+  TOUR.splice(0,TOUR.length,{sel:"#u3Create",t:"uT6T",d:"uT6D"},{sel:"#qsBtn",t:"uT1T",d:"uT1D"},{sel:".sg-topnav",t:"uT2T",d:"uT2D"},{sel:"#uQa",t:"uT4T",d:"uT4D"},{sel:"#meBtn",t:"uT5T",d:"uT5D"})}catch(e){console.error(e)}
 
 })();
 boot();
